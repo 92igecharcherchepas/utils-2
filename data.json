@@ -1,0 +1,30 @@
+{
+  "sysPlusUsers": [
+    "400447663696379908"
+  ],
+  "sysUsers": [
+    "400447663696379908"
+  ],
+  "ownerUsers": [
+    "400447663696379908"
+  ],
+  "logs": {
+    "owner": null,
+    "sys": null,
+    "clear": null,
+    "renew": null,
+    "mod": null,
+    "suggest": null
+  },
+  "warns": {},
+  "roleLimits": {},
+  "antiEveryChannels": [],
+  "antiChannelChannels": [],
+  "antiLinkChannels": [],
+  "antiRoleChannels": [],
+  "antiRankChannels": [],
+  "blackRankChannels": [],
+  "antiEveryEnforced": true,
+  "antibotEnabled": true,
+  "nodeRankRoles": []
+}
